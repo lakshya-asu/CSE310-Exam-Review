@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSE310 Exam Review - Comprehensive Study Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Main Content Area -->
+        <main class="slide-area">
+            <!-- Progress Indicator -->
+            <div class="progress-indicator">
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 5%"></div>
+                </div>
+                <span class="slide-counter">1 / 21</span>
+            </div>
+
+            <!-- Title Slide -->
+            <div class="slide active" id="slide-0">
+                <div class="slide-content title-slide">
+                    <div class="title-header">
+                        <h1>CSE310 Exam Review</h1>
+                        <h2>Comprehensive Study Guide</h2>
+                        <p class="subtitle">Modules 1, 2, and 6 - Algorithm Analysis Fundamentals</p>
+                    </div>
+                    <div class="modules-overview">
+                        <div class="module-card">
+                            <div class="module-number">1</div>
+                            <h3>Problems & Algorithms</h3>
+                            <p>Core definitions, algorithm properties, and complexity analysis fundamentals</p>
+                        </div>
+                        <div class="module-card">
+                            <div class="module-number">2</div>
+                            <h3>Asymptotic Notations</h3>
+                            <p>Big O, Omega, Theta notations and summation analysis techniques</p>
+                        </div>
+                        <div class="module-card">
+                            <div class="module-number">6</div>
+                            <h3>Decision Trees & Sorting</h3>
+                            <p>Tree construction, lower bound proofs, and algorithm comparison</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Overview Slide -->
+            <div class="slide" id="slide-1">
+                <div class="slide-content">
+                    <h1>Course Overview</h1>
+                    <div class="overview-grid">
+                        <div class="overview-section">
+                            <h3>Module 1: Problems, Instances, Solutions, Algorithms</h3>
+                            <div class="topic-list">
+                                <span class="topic-tag">Core definitions</span>
+                                <span class="topic-tag">Algorithm properties</span>
+                                <span class="topic-tag">Complexity analysis</span>
+                            </div>
+                        </div>
+                        <div class="overview-section">
+                            <h3>Module 2: Asymptotic Notations</h3>
+                            <div class="topic-list">
+                                <span class="topic-tag">Big O, Ω, Θ</span>
+                                <span class="topic-tag">Summations</span>
+                                <span class="topic-tag">Function analysis</span>
+                            </div>
+                        </div>
+                        <div class="overview-section">
+                            <h3>Module 6: Decision Trees & Sorting Lower Bound</h3>
+                            <div class="topic-list">
+                                <span class="topic-tag">Tree construction</span>
+                                <span class="topic-tag">Lower bound proof</span>
+                                <span class="topic-tag">Algorithm comparison</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 1 Slides -->
+            <div class="slide" id="slide-2">
+                <div class="slide-content">
+                    <h1>Module 1: Fundamental Definitions</h1>
+                    <div class="definitions-grid">
+                        <div class="definition-card">
+                            <h3>Problem</h3>
+                            <div class="definition">A general computational question to be answered, specified as a relationship between input and desired output</div>
+                            <div class="examples">
+                                <h4>Examples:</h4>
+                                <ul>
+                                    <li>Sorting: arrange n numbers in non-decreasing order</li>
+                                    <li>Searching: find target element in a collection</li>
+                                    <li>Graph traversal: find path between vertices</li>
+                                    <li>String matching: locate pattern in text</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="definition-card">
+                            <h3>Instance</h3>
+                            <div class="definition">A specific case of a problem with concrete input data</div>
+                            <div class="examples">
+                                <h4>Examples:</h4>
+                                <ul>
+                                    <li>Sort array [3, 1, 4, 2]</li>
+                                    <li>Find 7 in [2, 5, 7, 9, 12]</li>
+                                    <li>Find path from A to D in specific graph</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="definition-card">
+                            <h3>Solution</h3>
+                            <div class="definition">The correct answer to a specific problem instance</div>
+                            <div class="examples">
+                                <h4>Examples:</h4>
+                                <ul>
+                                    <li>[1, 2, 3, 4]</li>
+                                    <li>Index 2</li>
+                                    <li>Path: A→B→D</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="definition-card">
+                            <h3>Algorithm</h3>
+                            <div class="definition">A finite sequence of unambiguous instructions for solving any instance of a problem</div>
+                            <div class="examples">
+                                <h4>Examples:</h4>
+                                <ul>
+                                    <li>Merge Sort</li>
+                                    <li>Binary Search</li>
+                                    <li>Dijkstra's Algorithm</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide" id="slide-3">
+                <div class="slide-content">
+                    <h1>Algorithm Properties & Requirements</h1>
+                    <div class="properties-container">
+                        <div class="property-card">
+                            <div class="property-icon">✓</div>
+                            <h3>Correctness</h3>
+                            <p>Produces the correct output for every valid input</p>
+                            <div class="details">Verified through proof by induction, loop invariants, or formal verification methods</div>
+                        </div>
+                        <div class="property-card">
+                            <div class="property-icon">⏹</div>
+                            <h3>Finiteness</h3>
+                            <p>Must terminate after a finite number of steps</p>
+                            <div class="details">Proven by showing that some measure decreases with each iteration</div>
+                        </div>
+                        <div class="property-card">
+                            <div class="property-icon">📋</div>
+                            <h3>Definiteness</h3>
+                            <p>Each step must be precisely and unambiguously defined</p>
+                            <div class="details">No ambiguous operations or undefined behaviors allowed</div>
+                        </div>
+                        <div class="property-card">
+                            <div class="property-icon">📥</div>
+                            <h3>Input</h3>
+                            <p>Zero or more quantities that are externally supplied</p>
+                            <div class="details">Input specification must be clear and complete</div>
+                        </div>
+                        <div class="property-card">
+                            <div class="property-icon">📤</div>
+                            <h3>Output</h3>
+                            <p>One or more quantities with specified relation to inputs</p>
+                            <div class="details">Output specification must define success conditions</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide" id="slide-4">
+                <div class="slide-content">
+                    <h1>Time & Space Complexity Analysis</h1>
+                    <div class="complexity-grid">
+                        <div class="complexity-section">
+                            <h3>Time Complexity</h3>
+                            <div class="complexity-definition">
+                                Measure of how an algorithm's running time scales with input size n
+                            </div>
+                            <div class="complexity-types">
+                                <div class="type-item">
+                                    <strong>Worst-case:</strong> Maximum time over all inputs of size n
+                                </div>
+                                <div class="type-item">
+                                    <strong>Best-case:</strong> Minimum time over all inputs of size n
+                                </div>
+                                <div class="type-item">
+                                    <strong>Average-case:</strong> Expected time over all inputs of size n
+                                </div>
+                            </div>
+                            <div class="analysis-note">
+                                Analysis: Count primitive operations, focus on asymptotic growth
+                            </div>
+                        </div>
+                        <div class="complexity-section">
+                            <h3>Space Complexity</h3>
+                            <div class="complexity-definition">
+                                Measure of how memory usage scales with input size n
+                            </div>
+                            <div class="complexity-types">
+                                <div class="type-item">
+                                    <strong>Auxiliary space:</strong> Extra space used by algorithm
+                                </div>
+                                <div class="type-item">
+                                    <strong>Total space:</strong> Input space + auxiliary space
+                                </div>
+                            </div>
+                            <div class="analysis-note">
+                                Analysis: Count variables, data structures, recursion stack
+                            </div>
+                        </div>
+                    </div>
+                    <div class="example-section">
+                        <h3>Example: Linear Search</h3>
+                        <div class="code-block">
+for i = 1 to n:
+  if A[i] == x:
+    return i
+return -1
+                        </div>
+                        <div class="analysis-results">
+                            <div class="analysis-item">
+                                <strong>Time Analysis:</strong> T(n) = O(n) - may check all elements
+                            </div>
+                            <div class="analysis-item">
+                                <strong>Space Analysis:</strong> S(n) = O(1) - only uses constant extra variables
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Continue with remaining slides... -->
+            <div class="slide" id="slide-19">
+                <div class="slide-content">
+                    <h1>Practice Problem Set 1: Algorithm Analysis</h1>
+                    <div class="practice-container">
+                        <div class="problem-section">
+                            <h3>Problem:</h3>
+                            <p>Analyze the following recursive algorithm:</p>
+                            <div class="code-block">
+Mystery(A, n):
+1. if n ≤ 1: return A[1]
+2. mid = ⌊(left + right) / 2⌋
+3. maxLeft = Mystery(A[1...⌊n/2⌋], ⌊n/2⌋)
+4. maxRight = Mystery(A[⌊n/2⌋+1...n], ⌈n/2⌉)
+5. return max(maxLeft, maxRight)
+                            </div>
+                            <div class="questions">
+                                <p><strong>a)</strong> What problem does this algorithm solve?</p>
+                                <p><strong>b)</strong> Write the recurrence relation for time complexity</p>
+                                <p><strong>c)</strong> Solve the recurrence using Master Theorem</p>
+                            </div>
+                        </div>
+                        <div class="solution-section">
+                            <h3>Solution:</h3>
+                            <div class="solution-part">
+                                <p><strong>Part A:</strong> This algorithm finds the maximum element in an array using divide-and-conquer approach</p>
+                            </div>
+                            <div class="solution-part">
+                                <p><strong>Part B:</strong> T(n) = 2T(n/2) + O(1)<br>Base case: T(1) = O(1)</p>
+                            </div>
+                            <div class="solution-part">
+                                <p><strong>Part C:</strong> Using Master Theorem: a=2, b=2, f(n)=O(1)<br>
+                                log₂(2) = 1, and f(n) = O(n⁰)<br>
+                                Since 0 < 1, this is Case 1: T(n) = Θ(n¹) = Θ(n)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide" id="slide-20">
+                <div class="slide-content">
+                    <h1>Practice Problem Set 2: Asymptotic Analysis</h1>
+                    <div class="practice-container">
+                        <div class="problem-section">
+                            <h3>Problem:</h3>
+                            <p>For each function, determine the tightest asymptotic bound:</p>
+                            <div class="function-list">
+                                <div class="function-item">
+                                    <strong>a)</strong> f₁(n) = 5n³ + 3n² - 100n + 50
+                                </div>
+                                <div class="function-item">
+                                    <strong>b)</strong> f₂(n) = n²log₂(n) + n√n + 1000
+                                </div>
+                                <div class="function-item">
+                                    <strong>c)</strong> f₃(n) = 2^(log₂ n) + (log₂ n)²
+                                </div>
+                                <div class="function-item">
+                                    <strong>d)</strong> f₄(n) = ∑(i=1 to n) ∑(j=i to n) 1
+                                </div>
+                            </div>
+                        </div>
+                        <div class="solution-section">
+                            <h3>Solutions:</h3>
+                            <div class="solution-part">
+                                <p><strong>Part A:</strong> f₁(n) = Θ(n³)<br>
+                                The cubic term 5n³ dominates for large n</p>
+                            </div>
+                            <div class="solution-part">
+                                <p><strong>Part B:</strong> f₂(n) = Θ(n²log n)<br>
+                                n²log n grows faster than n^1.5 = n√n</p>
+                            </div>
+                            <div class="solution-part">
+                                <p><strong>Part C:</strong> f₃(n) = Θ(n)<br>
+                                2^(log₂ n) = n, and n dominates (log₂ n)²</p>
+                            </div>
+                            <div class="solution-part">
+                                <p><strong>Part D:</strong> f₄(n) = Θ(n²)<br>
+                                ∑(i=1 to n) (n-i+1) = ∑(k=1 to n) k = n(n+1)/2 = Θ(n²)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Navigation Controls -->
+        <div class="navigation-controls">
+            <button id="prevBtn" class="nav-button nav-button--prev">
+                <span class="nav-arrow">←</span>
+                <span class="nav-text">Previous</span>
+            </button>
+            <div class="slide-indicator">
+                <span id="currentSlide">1</span> / <span id="totalSlides">21</span>
+            </div>
+            <button id="nextBtn" class="nav-button nav-button--next">
+                <span class="nav-text">Next</span>
+                <span class="nav-arrow">→</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
